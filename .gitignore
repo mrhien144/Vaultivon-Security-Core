@@ -1,0 +1,12 @@
+*.jks
+*.p12
+*.pfx
+*.keystore
+*.aab
+*.apk
+*.vlt
+*.jar
+.gradle/
+build/
+local.properties
+.env

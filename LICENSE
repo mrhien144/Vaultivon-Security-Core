@@ -1,0 +1,10 @@
+Vaultivon Security Core — Source Review License, version 1.0
+Copyright (c) 2026 HienSoft Studio / the Vaultivon copyright holder.
+
+Permission is granted, free of charge, to view, download, copy, and locally modify and execute the covered source solely for personal study, non-production security review, reproducibility testing and responsible vulnerability reporting. Review may be undertaken by individuals or organizations, including professional security researchers. GitHub-hosted viewing and forking are permitted to the extent required by GitHub's Terms of Service. Reasonable excerpts may be quoted for security reporting and commentary with attribution.
+
+Except for these permissions or rights provided by applicable law, redistribution, incorporation into another product or service, and commercial exploitation of the covered implementation require separate written permission from the copyright holder. No trademark rights are granted. This license applies only to original Vaultivon material in this repository; third-party code and dependencies retain their own applicable licenses. Retain this notice in permitted copies.
+
+THE MATERIAL IS PROVIDED AS IS, WITHOUT WARRANTY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT, TO THE EXTENT PERMITTED BY LAW. NOTHING IN THIS LICENSE RESTRICTS NON-WAIVABLE RIGHTS OR LAWFUL VULNERABILITY RESEARCH RIGHTS. THE COPYRIGHT HOLDER IS NOT LIABLE FOR DAMAGES ARISING FROM USE OF THE REVIEW MATERIAL TO THE EXTENT PERMITTED BY LAW.
+
+This is a source-available review license, not an OSI-approved open-source license. Contact the copyright holder for other permissions.
